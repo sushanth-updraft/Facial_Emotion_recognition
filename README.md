@@ -73,7 +73,8 @@ The project demonstrates how Artificial Intelligence can be used to understand h
 <img width="1600" height="1200" alt="WhatsApp Image 2026-12-21 at 11 47 13 AM" src="https://github.com/user-attachments/assets/1a556fc0-acaa-407c-847b-b9b15f24236f" />
 <img width="1600" height="1200" alt="WhatsApp Image 2026-12-21 at 11 47 14 AM" src="https://github.com/user-attachments/assets/909083f6-d0eb-4ec9-84ab-96cca7121646" />
 
-
+[!NOTE]
+> These screenshots were captured after face detection had completed. Once a face is detected, the emotion label in the bounding box stays frozen on the screen, so it looks the same across screenshots. The song list on the right is still generated for each detected emotion.
 
 
 ## Results
