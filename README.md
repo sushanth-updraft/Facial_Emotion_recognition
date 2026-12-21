@@ -64,6 +64,18 @@ The project demonstrates how Artificial Intelligence can be used to understand h
 
 ---
 
+## ScreenShots
+
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-21 at 11 47 12 AM (1)" src="https://github.com/user-attachments/assets/67b0c443-01e5-4a0a-ad50-2db05796fd6e" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-21 at 11 47 12 AM" src="https://github.com/user-attachments/assets/fd68ade1-4e75-47d5-922c-c5db6b79e464" />
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-21 at 11 47 13 AM (1)" src="https://github.com/user-attachments/assets/dd7c148b-0e46-4c53-8de4-30c68066428e" />
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-21 at 11 47 13 AM (2)" src="https://github.com/user-attachments/assets/738de6cc-e88c-4b72-b16b-90ad9ed9a2e7" />
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-21 at 11 47 13 AM" src="https://github.com/user-attachments/assets/1a556fc0-acaa-407c-847b-b9b15f24236f" />
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-21 at 11 47 14 AM" src="https://github.com/user-attachments/assets/909083f6-d0eb-4ec9-84ab-96cca7121646" />
+
+
+
+
 ## Results
 
 The model successfully detects facial emotions and demonstrates the effectiveness of Deep Learning techniques in recognizing human emotional expressions.
